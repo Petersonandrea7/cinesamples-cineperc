@@ -67,3 +67,4 @@ Use the keyswitch range shown in the Articulations tab, or click the on-screen a
 Cinesamples Cineperc is a trademark of Cinesamples. Windows is a trademark of Microsoft Corporation. All product names are acknowledged as property of their respective owners.
 
 <!-- m:942e71caeb -->
+
